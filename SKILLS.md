@@ -99,6 +99,20 @@ This repository contains reusable AI skills for software development, UI/UX desi
   - **File:** `skills/ponytail/SKILL.md`
   - **Source:** `DietrichGebert/ponytail`
 
+
+- **Modern Web Guidance** — Search and retrieve up-to-date, expert-curated guidance for modern web platform features, HTML, CSS, browser APIs, accessibility, performance, and client-side JavaScript.
+  - **Use when:** Before implementing or updating web UI, CSS, browser APIs, or client-side JS. Skip backend, infrastructure, and unrelated tooling tasks.
+  - **File:** `skills/modern-web-guidance/SKILL.md`
+  - **Runtime:** `npx -y modern-web-guidance@latest ...` (Node.js 22+; fetched separately from skill installation).
+  - **Upstream:** `GoogleChrome/modern-web-guidance` (Apache-2.0; license included in the skill folder).
+
+- **Chrome Extensions** — Build, debug, and prepare Manifest V3 Chrome Extensions for Chrome Web Store publication, with API-specific references.
+  - **Use when:** Creating, modifying, debugging, or documenting Chrome extensions, manifest permissions, content scripts, service workers, side panels, or Web Store submissions.
+  - **File:** `skills/chrome-extensions/SKILL.md`
+  - **References:** `skills/chrome-extensions/references/`
+  - **Related skill:** Modern Web Guidance for general web-platform patterns and relevant Prompt API guidance.
+  - **Upstream:** `GoogleChrome/modern-web-guidance` (Apache-2.0; license included in the skill folder).
+
 ## Skill catalog entry format
 
 - **Skill name** — Short description of the capability.
