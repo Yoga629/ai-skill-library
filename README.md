@@ -152,3 +152,31 @@ npx skills add Yoga629/ai-skill-library --skill browser-act-skill-forge
 BrowserAct CLI must be installed and configured first. Skill Forge is not a general-purpose browser skill; use it when a reusable, site-specific capability is actually needed.
 
 **Safety:** Both skills are limited to authorized access. Do not bypass access controls, CAPTCHA/security restrictions, or paywalls. Confirm before consequential actions such as submitting forms, posting, uploading, purchasing, or changing account settings.
+
+
+### Agent Desktop
+
+Agent Desktop lets an AI agent inspect and operate native desktop applications through the operating system accessibility tree. It is a desktop-control tool, not a browser automation tool. See [`skills/agent-desktop/SKILL.md`](skills/agent-desktop/SKILL.md).
+
+Install the skill from this library:
+
+```bash
+npx skills add Yoga629/ai-skill-library --skill agent-desktop
+```
+
+Install its CLI runtime separately (Node.js 18+):
+
+```bash
+npm install -g agent-desktop
+agent-desktop version
+agent-desktop status
+```
+
+Before the first interaction, load the version-matched runtime instructions:
+
+```bash
+agent-desktop skills get desktop
+agent-desktop skills get platform
+```
+
+The CLI embeds its core and platform guides, so runtime instructions are preferred over a copied static guide. See the [official skills documentation](https://agent-browser.dev/desktop/skills).
