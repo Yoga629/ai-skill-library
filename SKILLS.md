@@ -22,6 +22,13 @@ This repository contains reusable AI skills for software development, UI/UX desi
   - **File:** `skills/antigravity-skills-manager/SKILL.md`
   - **Package:** `@rmyndharis/antigravity-skills`
 
+- **Agent Browser** — Browser automation CLI for Chrome/Chromium using CDP, accessibility snapshots, and compact element refs.
+  - **Use when:** The user requests website interaction, navigation, form workflows, screenshots, extraction, web-app QA, or browser automation.
+  - **File:** `skills/agent-browser/SKILL.md`
+  - **Runtime:** `npm install -g agent-browser`, then `agent-browser install`.
+  - **Runtime guidance:** Always load `agent-browser skills get core` before using the CLI; load specialized guidance with `agent-browser skills get <name>`.
+  - **Upstream:** `vercel-labs/agent-browser` (Apache-2.0; license included in the skill folder).
+
 - **BrowserAct** — Automate browser workflows and extract rendered website content using the BrowserAct CLI, subject to user authorization and confirmation gates.
   - **Use when:** The user explicitly requests BrowserAct, local browser automation, authenticated browser interaction, or JavaScript-rendered page extraction.
   - **File:** `skills/browser-act/SKILL.md`
