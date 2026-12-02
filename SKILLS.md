@@ -35,6 +35,13 @@ This repository contains reusable AI skills for software development, UI/UX desi
   - **Dependency:** BrowserAct CLI and its core skill.
   - **Upstream:** `browser-act/skills` (MIT).
 
+- **Agent Desktop** — Inspect and operate native desktop applications through the OS accessibility tree using the Agent Desktop CLI.
+  - **Use when:** The user requests native desktop-app inspection, interaction, automation, or verification.
+  - **File:** `skills/agent-desktop/SKILL.md`
+  - **Runtime:** `npm install -g agent-desktop` (Node.js 18+)
+  - **Runtime guides:** Load `agent-desktop skills get desktop` and `agent-desktop skills get platform` before the first action.
+  - **Upstream:** `vercel-labs/agent-desktop` (Apache-2.0; license included in the skill folder).
+
 - **Graphify** — Build and query persistent knowledge graphs for complex codebases and project corpora, with a Codex-targeted workflow and supporting references.
   - **Use when:** Architecture, cross-file relationships, documentation-to-code links, or repeated structural questions make a graph worthwhile.
   - **File:** `skills/graphify/SKILL.md`
