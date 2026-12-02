@@ -35,10 +35,12 @@ After Find Skills, select additional skills only when they materially help the t
 - **Graphify:** For large or unfamiliar codebases, architecture questions, cross-file relationships, or repeated queries over the same project corpus, check for an existing `graphify-out/graph.json` first. Query an existing graph before rebuilding. For a simple one-off lookup, use targeted search/read instead of building a graph.
 - **CodeGraph:** Use when its project code-relationship analysis fits the repository and task.
 - **BrowserAct:** Use for user-requested local browser automation, JavaScript-rendered page inspection, or browser interaction where the user has authorized access. Load its skill before running BrowserAct commands; install the CLI only when needed and with the user's awareness.
+- **Agent Desktop:** Use for native desktop-app inspection and interaction through the OS accessibility tree. Before the first action, run `agent-desktop status`, `agent-desktop skills get desktop`, and `agent-desktop skills get platform`; follow the version-matched runtime guides. This is not a browser automation substitute.
+
 - **BrowserAct Skill Forge:** Use when the user asks to create a reusable, website-specific Skill. It depends on BrowserAct. Do not use it for a one-off page lookup.
 - **Other specialized skills:** Use only when their documented scope fits, such as retrieving a design-system specification or running a post-implementation UI review.
 
-For BrowserAct tasks, do not bypass authentication, access controls, paywalls, CAPTCHAs, rate limits, or other technical restrictions. Require confirmation before consequential browser actions (form submissions, messages, uploads, purchases, account changes, or deletions). Do not expose credentials, cookies, or session tokens.
+For BrowserAct tasks, do not bypass authentication, access controls, paywalls, CAPTCHAs, rate limits, or other technical restrictions. Require confirmation before consequential browser actions (form submissions, messages, uploads, purchases, account changes, or deletions). Do not expose credentials, cookies, or session tokens.\n\nFor Agent Desktop tasks, treat snapshots, clipboard contents, screenshots, and traces as potentially private. Require confirmation before consequential desktop actions (submissions, messages, uploads, purchases, settings changes, or deletions). Verify effects after acting, and retry only when the CLI explicitly reports the retry as safe.
 
 When coding is involved, apply Ponytail to the implementation after the relevant discovery and inspection steps.
 
