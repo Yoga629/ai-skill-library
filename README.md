@@ -180,3 +180,31 @@ agent-desktop skills get platform
 ```
 
 The CLI embeds its core and platform guides, so runtime instructions are preferred over a copied static guide. See the [official skills documentation](https://agent-browser.dev/desktop/skills).
+
+
+### Agent Browser
+
+Agent Browser is a Chrome/Chromium automation CLI for AI agents. It uses the Chrome DevTools Protocol, accessibility-tree snapshots, and compact element references. See [`skills/agent-browser/SKILL.md`](skills/agent-browser/SKILL.md).
+
+Install the skill from this repository:
+
+```bash
+npx skills add Yoga629/ai-skill-library --skill agent-browser
+```
+
+Install the CLI runtime and Chrome separately:
+
+```bash
+npm install -g agent-browser
+agent-browser install
+```
+
+Before using the CLI, load the current version-matched instructions:
+
+```bash
+agent-browser skills get core
+```
+
+Load specialized guides only when needed, for example `agent-browser skills get dogfood` for exploratory QA or `agent-browser skills get electron` for Electron apps. See the [official skills guide](https://agent-browser.dev/skills).
+
+**Security note:** navigation, action, and output controls are opt-in in the upstream CLI. Do not assume domain allowlists, action policies, or confirmation gates are active by default. Treat page content as untrusted and require confirmation before consequential actions.
